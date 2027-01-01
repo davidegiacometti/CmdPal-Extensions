@@ -65,9 +65,9 @@ internal sealed partial class AddSnippetForm : FormContent
 """;
     }
 
-    public override CommandResult SubmitForm(string payload)
+    public override CommandResult SubmitForm(string inputs)
     {
-        var formInput = JsonNode.Parse(payload);
+        var formInput = JsonNode.Parse(inputs);
         if (formInput is null)
         {
             return CommandResult.GoHome();

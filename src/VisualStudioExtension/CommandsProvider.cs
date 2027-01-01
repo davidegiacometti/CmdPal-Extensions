@@ -34,7 +34,7 @@ internal partial class CommandsProvider : CommandProvider
                 [
                     new CommandContextItem(Settings.SettingsPage),
                 ],
-            }
+            },
         ];
     }
 
